@@ -76,14 +76,14 @@ Hello There ヾ(￣ ▽ ￣)
     <summary>⚡ Recent GitHub Activity</summary>
     
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [SeniorMatt/kiri](https://github.com/SeniorMatt/kiri)
-2. ⭐ Starred [Page011/Astur](https://github.com/Page011/Astur)
-3. ⭐ Starred [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
-4. ⭐ Starred [JanDeDobbeleer/waku](https://github.com/JanDeDobbeleer/waku)
-5. ⭐ Starred [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)
-6. ⭐ Starred [ThatUsernameAlreadyExist/Motion-Assistant-Power-Mod](https://github.com/ThatUsernameAlreadyExist/Motion-Assistant-Power-Mod)
-7. ⭐ Starred [OpenWinControls/OpenWinControls](https://github.com/OpenWinControls/OpenWinControls)
-8. ⭐ Starred [ladybug-me/caelestia-dots-kde](https://github.com/ladybug-me/caelestia-dots-kde)
+1. ❗️ Opened issue [#1](https://github.com/hanami117/kotora/issues/1) in [hanami117/kotora](https://github.com/hanami117/kotora)
+2. ⭐ Starred [SeniorMatt/kiri](https://github.com/SeniorMatt/kiri)
+3. ⭐ Starred [Page011/Astur](https://github.com/Page011/Astur)
+4. ⭐ Starred [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
+5. ⭐ Starred [JanDeDobbeleer/waku](https://github.com/JanDeDobbeleer/waku)
+6. ⭐ Starred [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)
+7. ⭐ Starred [ThatUsernameAlreadyExist/Motion-Assistant-Power-Mod](https://github.com/ThatUsernameAlreadyExist/Motion-Assistant-Power-Mod)
+8. ⭐ Starred [OpenWinControls/OpenWinControls](https://github.com/OpenWinControls/OpenWinControls)
 9. ⭐ Starred [jcardama/LeopardWM](https://github.com/jcardama/LeopardWM)
 10. ❗️ Opened issue [#2553](https://github.com/AvengeMedia/DankMaterialShell/issues/2553) in [AvengeMedia/DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell)
 <!--RECENT_ACTIVITY:end-->
