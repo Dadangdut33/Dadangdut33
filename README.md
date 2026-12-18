@@ -76,16 +76,16 @@ Hello There ヾ(￣ ▽ ￣)
     <summary>⚡ Recent GitHub Activity</summary>
     
 <!--RECENT_ACTIVITY:start-->
-1. ❗️ Opened issue [#101](https://github.com/Dadangdut33/Speech-Translate/issues/101) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-2. ✔️ Closed issue [#29](https://github.com/Dadangdut33/Screen-Translate/issues/29) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-3. ✔️ Closed issue [#21](https://github.com/Dadangdut33/Screen-Translate/issues/21) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-4. ✔️ Closed issue [#19](https://github.com/Dadangdut33/Screen-Translate/issues/19) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-5. ✔️ Closed issue [#20](https://github.com/Dadangdut33/Screen-Translate/issues/20) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-6. ✔️ Closed issue [#24](https://github.com/Dadangdut33/Screen-Translate/issues/24) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-7. ✔️ Closed issue [#27](https://github.com/Dadangdut33/Screen-Translate/issues/27) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-8. ✔️ Closed issue [#28](https://github.com/Dadangdut33/Screen-Translate/issues/28) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-9. ❗️ Opened issue [#1](https://github.com/hanami117/kotora/issues/1) in [hanami117/kotora](https://github.com/hanami117/kotora)
-10. ⭐ Starred [SeniorMatt/kiri](https://github.com/SeniorMatt/kiri)
+1. ⭐ Starred [stablyai/orca](https://github.com/stablyai/orca)
+2. ❗️ Opened issue [#101](https://github.com/Dadangdut33/Speech-Translate/issues/101) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+3. ✔️ Closed issue [#29](https://github.com/Dadangdut33/Screen-Translate/issues/29) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+4. ✔️ Closed issue [#21](https://github.com/Dadangdut33/Screen-Translate/issues/21) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+5. ✔️ Closed issue [#19](https://github.com/Dadangdut33/Screen-Translate/issues/19) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+6. ✔️ Closed issue [#20](https://github.com/Dadangdut33/Screen-Translate/issues/20) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+7. ✔️ Closed issue [#24](https://github.com/Dadangdut33/Screen-Translate/issues/24) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+8. ✔️ Closed issue [#27](https://github.com/Dadangdut33/Screen-Translate/issues/27) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+9. ✔️ Closed issue [#28](https://github.com/Dadangdut33/Screen-Translate/issues/28) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+10. ❗️ Opened issue [#1](https://github.com/hanami117/kotora/issues/1) in [hanami117/kotora](https://github.com/hanami117/kotora)
 <!--RECENT_ACTIVITY:end-->
 
 </details>
