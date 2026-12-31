@@ -76,16 +76,16 @@ Hello There ヾ(￣ ▽ ￣)
     <summary>⚡ Recent GitHub Activity</summary>
     
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#101](https://github.com/Dadangdut33/Speech-Translate/issues/101) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-2. 💪 Opened PR [#102](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-3. ⭐ Starred [braces157/MotionWM](https://github.com/braces157/MotionWM)
-4. ⭐ Starred [zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets)
-5. ⭐ Starred [stablyai/orca](https://github.com/stablyai/orca)
-6. ❗️ Opened issue [#101](https://github.com/Dadangdut33/Speech-Translate/issues/101) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-7. ✔️ Closed issue [#29](https://github.com/Dadangdut33/Screen-Translate/issues/29) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-8. ✔️ Closed issue [#21](https://github.com/Dadangdut33/Screen-Translate/issues/21) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-9. ✔️ Closed issue [#19](https://github.com/Dadangdut33/Screen-Translate/issues/19) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
-10. ✔️ Closed issue [#20](https://github.com/Dadangdut33/Screen-Translate/issues/20) in [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate)
+1. ⭐ Starred [puxxbu/UtaSync](https://github.com/puxxbu/UtaSync)
+2. 🔱 Forked [Dadangdut33/Cisco_AnyConnect_VPN](https://github.com/Dadangdut33/Cisco_AnyConnect_VPN) from [armandinhox/Cisco_AnyConnect_VPN](https://github.com/armandinhox/Cisco_AnyConnect_VPN)
+3. ❗️ Opened issue [#74](https://github.com/braces157/MotionWM/issues/74) in [braces157/MotionWM](https://github.com/braces157/MotionWM)
+4. ⭐ Starred [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
+5. ❌ Closed PR [#66](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+6. ❌ Closed PR [#93](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+7. ✔️ Closed issue [#38](https://github.com/Dadangdut33/Speech-Translate/issues/38) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+8. ✔️ Closed issue [#43](https://github.com/Dadangdut33/Speech-Translate/issues/43) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+9. ✔️ Closed issue [#65](https://github.com/Dadangdut33/Speech-Translate/issues/65) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+10. ✔️ Closed issue [#69](https://github.com/Dadangdut33/Speech-Translate/issues/69) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
 <!--RECENT_ACTIVITY:end-->
 
 </details>
