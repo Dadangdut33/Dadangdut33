@@ -76,16 +76,16 @@ Hello There ヾ(￣ ▽ ￣)
     <summary>⚡ Recent GitHub Activity</summary>
     
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [puxxbu/UtaSync](https://github.com/puxxbu/UtaSync)
-2. 🔱 Forked [Dadangdut33/Cisco_AnyConnect_VPN](https://github.com/Dadangdut33/Cisco_AnyConnect_VPN) from [armandinhox/Cisco_AnyConnect_VPN](https://github.com/armandinhox/Cisco_AnyConnect_VPN)
-3. ❗️ Opened issue [#74](https://github.com/braces157/MotionWM/issues/74) in [braces157/MotionWM](https://github.com/braces157/MotionWM)
-4. ⭐ Starred [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
-5. ❌ Closed PR [#66](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-6. ❌ Closed PR [#93](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-7. ✔️ Closed issue [#38](https://github.com/Dadangdut33/Speech-Translate/issues/38) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-8. ✔️ Closed issue [#43](https://github.com/Dadangdut33/Speech-Translate/issues/43) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-9. ✔️ Closed issue [#65](https://github.com/Dadangdut33/Speech-Translate/issues/65) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
-10. ✔️ Closed issue [#69](https://github.com/Dadangdut33/Speech-Translate/issues/69) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+1. ⭐ Starred [Dadangdut33/yasbrutalist](https://github.com/Dadangdut33/yasbrutalist)
+2. ⭐ Starred [Scrakk-Team/bamboui](https://github.com/Scrakk-Team/bamboui)
+3. ⭐ Starred [puxxbu/UtaSync](https://github.com/puxxbu/UtaSync)
+4. 🔱 Forked [Dadangdut33/Cisco_AnyConnect_VPN](https://github.com/Dadangdut33/Cisco_AnyConnect_VPN) from [armandinhox/Cisco_AnyConnect_VPN](https://github.com/armandinhox/Cisco_AnyConnect_VPN)
+5. ❗️ Opened issue [#74](https://github.com/braces157/MotionWM/issues/74) in [braces157/MotionWM](https://github.com/braces157/MotionWM)
+6. ⭐ Starred [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
+7. ❌ Closed PR [#66](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+8. ❌ Closed PR [#93](undefined) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+9. ✔️ Closed issue [#38](https://github.com/Dadangdut33/Speech-Translate/issues/38) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
+10. ✔️ Closed issue [#43](https://github.com/Dadangdut33/Speech-Translate/issues/43) in [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate)
 <!--RECENT_ACTIVITY:end-->
 
 </details>
